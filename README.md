@@ -68,8 +68,6 @@ I’m always open to discussing new opportunities, projects, or just chatting ab
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mehedi-pathan)](https://github.com/anuraghazra/github-readme-stats)
 
-![GitHub metrics](https://metrics.lecoq.io/mehedi-pathan)  
-
 ![GitHub streak stats](https://streak-stats.demolab.com/?user=mehedi-pathan)  
 
 © 2018–Present **Mehedi Pathan** • All rights reserved.
